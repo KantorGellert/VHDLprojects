@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Mon Mar 23 16:26:12 2026
+# Process ID: 10832
+# Current directory: C:/Users/Gellert/VHDLproject/MUX_DEMUX/MUX_DEMUX.runs/synth_1
+# Command line: vivado.exe -log DEMUX_124_Dataflow.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source DEMUX_124_Dataflow.tcl
+# Log file: C:/Users/Gellert/VHDLproject/MUX_DEMUX/MUX_DEMUX.runs/synth_1/DEMUX_124_Dataflow.vds
+# Journal file: C:/Users/Gellert/VHDLproject/MUX_DEMUX/MUX_DEMUX.runs/synth_1\vivado.jou
+# Running On: Aspire-7, OS: Windows, CPU Frequency: 2096 MHz, CPU Physical cores: 8, Host memory: 14966 MB
+#-----------------------------------------------------------
+source DEMUX_124_Dataflow.tcl -notrace
